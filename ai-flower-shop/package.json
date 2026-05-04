@@ -36,10 +36,10 @@
     "dayjs": "^1.11.13",
     "framer-motion": "^12.23.0",
     "jest": "^30.0.2",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "lucide-react": "^0.475.0",
-    "next": "^15.3.2",
-    "next-auth": "^4.24.11",
+    "next": "^15.5.15",
+    "next-auth": "^4.24.12",
     "openai": "^5.8.2",
     "pdf-parse": "^1.1.1",
     "prisma": "^6.11.0",
@@ -53,7 +53,7 @@
     "supertest": "^7.1.1",
     "tailwind-merge": "^3.3.0",
     "tailwindcss-animate": "^1.0.7",
-    "vercel": "^44.2.5"
+    "vercel": "^53.1.0"
   },
   "devDependencies": {
     "@biomejs/biome": "1.9.4",
@@ -68,6 +68,6 @@
     "postcss": "^8.5.3",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.8.3",
-    "undici": "^7.10.0"
+    "undici": "^7.25.0"
   }
 }
